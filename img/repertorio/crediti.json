@@ -1781,5 +1781,49 @@
    "new york",
    "stagionalità"
   ]
+ },
+ "black-friday-apple-store-new-york-2011": {
+  "file": "black-friday-apple-store-new-york-2011.jpg",
+  "soggetto": "La folla del Black Friday davanti all'Apple Store della Fifth Avenue, a New York, nel 2011",
+  "autore": "JoeInQueens",
+  "licenza": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Black_Friday_at_the_Apple_Store_on_Fifth_Avenue,_New_York_City,_2011.jpg",
+  "temi": [
+   "black friday",
+   "consumi",
+   "negozi",
+   "new york",
+   "wall street",
+   "ringraziamento"
+  ]
+ },
+ "stellantis-mirafiori-marchi": {
+  "file": "stellantis-mirafiori-marchi.jpg",
+  "soggetto": "L'ingresso dello stabilimento di Mirafiori a Torino con i marchi Lancia, Fiat e Alfa Romeo",
+  "autore": "SurfAst",
+  "licenza": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:FiatMirafiori8.jpg",
+  "temi": [
+   "stellantis",
+   "fiat",
+   "mirafiori",
+   "torino",
+   "auto",
+   "piazza affari"
+  ]
+ },
+ "dario-amodei-disrupt-2023-mano": {
+  "file": "dario-amodei-disrupt-2023-mano.jpg",
+  "soggetto": "Dario Amodei, amministratore delegato di Anthropic, a TechCrunch Disrupt 2023",
+  "autore": "TechCrunch",
+  "licenza": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_03.jpg",
+  "temi": [
+   "anthropic",
+   "dario amodei",
+   "intelligenza artificiale",
+   "claude",
+   "ipo"
+  ]
  }
 }
