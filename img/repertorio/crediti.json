@@ -1825,5 +1825,19 @@
    "claude",
    "ipo"
   ]
+ },
+ "buffett-casa-omaha-dundee": {
+  "file": "buffett-casa-omaha-dundee.jpg",
+  "soggetto": "La casa di Omaha, nel quartiere di Dundee, indicata come l'abitazione di Warren Buffett dagli anni Cinquanta",
+  "autore": "Smallbones",
+  "licenza": "Pubblico dominio",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Dundee_HD_Omaha_NE.JPG",
+  "temi": [
+   "warren buffett",
+   "omaha",
+   "berkshire hathaway",
+   "value investing",
+   "necrologio"
+  ]
  }
 }
