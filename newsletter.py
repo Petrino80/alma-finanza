@@ -108,7 +108,7 @@ def numeri(lun, dom):
         if not oggi or not prima or abs(oggi[-1] - chius) > chius * 0.0015:
             print("   numeri: %s scartato, la serie non torna con la chiusura ufficiale %s" % (sim, chius))
             continue
-        righe.append((nome, chius, (chius / prima[-1] - 1) * 100, giorno))
+        righe.append((nome, chius, (chius / prima[-1] - 1) * 100, giorno, max(d for d, c in serie if d < lun)))
     return righe
 
 
@@ -222,11 +222,11 @@ def componi(a, giorni, righe, par, lun, ultimo, campagna):
     # --- agenda
     if a.agenda:
         voci = [v.split("|", 1) for v in a.agenda.split(";") if v.strip()]
-        R.append(titolo_sez("Cosa aspettarsi questa settimana"))
+        R.append(titolo_sez("Cosa aspettarsi nei prossimi giorni"))
         R.append('<tr><td style="padding:2px 28px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">' + "".join(
             '<tr><td width="118" valign="top" style="padding:9px 10px 9px 0;font:700 14px %s;color:%s">%s</td><td valign="top" style="padding:9px 0;font:400 14.5px/1.5 %s;color:%s">%s</td></tr>'
             % (FONT, BLU, e(q.strip()), FONT, INK2, e(t.strip())) for q, t in voci) + '</table></td></tr>')
-        T.append("COSA ASPETTARSI QUESTA SETTIMANA\n" + "\n".join("%s: %s" % (q.strip(), t.strip()) for q, t in voci) + "\n\n")
+        T.append("COSA ASPETTARSI NEI PROSSIMI GIORNI\n" + "\n".join("%s: %s" % (q.strip(), t.strip()) for q, t in voci) + "\n\n")
 
     # --- in evidenza
     R.append(titolo_sez("Da leggere"))
@@ -252,7 +252,10 @@ def componi(a, giorni, righe, par, lun, ultimo, campagna):
         gg = datetime.date.fromisoformat(righe[0][3])
         R.append(titolo_sez("I numeri della settimana"))
         tab = ""
-        for nome, chius, sett, _ in righe:
+        rifv = righe[0][4]
+        estesa = lun.weekday() != 0 or (ultimo - lun).days > 6
+        intest = "Dal %d %s" % (rifv.day, MESI[rifv.month - 1][:3]) if estesa else "Settimana"
+        for nome, chius, sett, _, _ in righe:
             col = "#059669" if sett >= 0 else "#dc2626"
             tab += ('<tr><td style="padding:11px 0;border-bottom:1px solid %s;font:600 15px %s;color:%s">%s</td>'
                     '<td align="right" style="padding:11px 0;border-bottom:1px solid %s;font:400 15px %s;color:%s">%s</td>'
@@ -261,9 +264,9 @@ def componi(a, giorni, righe, par, lun, ultimo, campagna):
         R.append('<tr><td style="padding:2px 28px 0"><table role="presentation" width="100%%" cellpadding="0" cellspacing="0">'
                  '<tr><td style="font:700 11px %s;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;padding-bottom:4px">Indice</td>'
                  '<td align="right" style="font:700 11px %s;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;padding-bottom:4px">Chiusura %d %s</td>'
-                 '<td align="right" style="font:700 11px %s;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;padding-bottom:4px">Settimana</td></tr>%s</table></td></tr>'
-                 % (FONT, FONT, gg.day, MESI[gg.month - 1][:3], FONT, tab))
-        T.append("\nI NUMERI DELLA SETTIMANA\n" + "\n".join("%s: %s (%s%s%% nella settimana)" % (n, it(c), "+" if s >= 0 else "−", it(s)) for n, c, s, _ in righe) + "\n")
+                 '<td align="right" style="font:700 11px %s;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;padding-bottom:4px">%s</td></tr>%s</table></td></tr>'
+                 % (FONT, FONT, gg.day, MESI[gg.month - 1][:3], FONT, intest, tab))
+        T.append("\nI NUMERI DELLA SETTIMANA\n" + "\n".join("%s: %s (%s%s%% %s)" % (n, it(c), "+" if s >= 0 else "−", it(s), intest.lower() if estesa else "nella settimana") for n, c, s, _, _ in righe) + "\n")
 
     # --- cosa abbiamo imparato (Impara la Finanza e glossario)
     concetti, voci = imparato([s["href"] for s in tutte], a.impara)
@@ -353,6 +356,8 @@ def main():
     ap.add_argument("--intro", required=True, help="due-quattro frasi di apertura, scritte sui dati degli articoli")
     ap.add_argument("--evidenza", help="parti del nome file degli articoli in evidenza, separate da virgola (il primo ha la foto grande)")
     ap.add_argument("--agenda", help='appuntamenti, nella forma "Quando|che cosa;Quando|che cosa"')
+    ap.add_argument("--dal", help="primo giorno del periodo (AAAA-MM-GG), per un'edizione che copre più di una settimana (es. dopo un'edizione saltata)")
+    ap.add_argument("--al", help="ultimo giorno del periodo (AAAA-MM-GG), con --dal")
     ap.add_argument("--impara", help="parti dei titoli delle schede di Impara la Finanza da mettere in «Cosa abbiamo imparato», separate da virgola (predefinito: una per articolo, al massimo 6)")
     a = ap.parse_args()
 
@@ -360,6 +365,10 @@ def main():
     rif = datetime.date.fromisoformat(a.settimana or max(m.group(2) for m in BLOCCO.finditer(idx)))
     lun = rif - datetime.timedelta(days=rif.weekday())
     dom = lun + datetime.timedelta(days=6)
+    if a.dal:
+        lun = datetime.date.fromisoformat(a.dal)
+        dom = datetime.date.fromisoformat(a.al) if a.al else rif
+        assert lun <= dom, "--dal dopo --al"
     giorni = schede_della_settimana(lun, dom)
     assert giorni, "nessun articolo fra %s e %s" % (lun, dom)
     ultimo = datetime.date.fromisoformat(max(giorni))
