@@ -20,6 +20,10 @@ BLOCCHI DA METTERE NEL TESTO DELL'ARTICOLO, DOPO il paragrafo <p class="lead"> (
       campi per indice: simbolo Yahoo | nome | chiusura ufficiale | variazione in punti (con segno) — Piazza Affari: FTSEMIB.MI
   Scheda numeri di un'azienda (nel punto in cui compare il commento):
       <!-- SCHEDA | CoreWeave | Dati del trimestre | Ricavi trimestrali|3,661 mld $|+168% su base annua ; Contratti in portafoglio|132,5 mld $ -->
+  Grafico tecnico (nel punto in cui compare il commento; serie «Il grafico della settimana»): prezzo e medie mobili
+  a 50 e 200 sedute degli ultimi 12 mesi fino alla seduta indicata, dati Yahoo, disegnato da impagina-tecnica.py
+      <!-- GRAFICO | FTSEMIB.MI | 2026-12-04 -->
+      simbolo: uno dei mercati o dei titoli di impagina-tecnica.py; i numeri del testo da: python3 impagina-tecnica.py --grafico SIMBOLO --al DATA
   Sintesi (facoltativo): <!-- SINTESI --><ul><li>...</li></ul><!-- /SINTESI -->
       Se manca, l'"In sintesi" si ricava dal riquadro finale "Da ricordare" (voci separate da " · ").
       Se mancano entrambi lo script si ferma: non inventa nulla.
@@ -27,7 +31,7 @@ BLOCCHI DA METTERE NEL TESTO DELL'ARTICOLO, DOPO il paragrafo <p class="lead"> (
 import re, sys, os, json, html, subprocess, datetime
 
 B = os.path.dirname(os.path.abspath(__file__)) + '/'
-CSS_V = '4'
+CSS_V = '5'
 MARK = '<!-- LAYOUT-D v1 -->'
 
 CATEGORIE = {  # nome nel banner -> (data-cat, pagina categoria)
@@ -44,7 +48,8 @@ COLORE_BANNER = {'blue': 'wall', 'emerald': 'milano', 'red': 'macro', 'amber': '
 MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre']
 NAV = [('Home', 'index.html'), ('Wall Street', 'categoria-wall-street.html'), ('Borsa Milano', 'categoria-borsa-milano.html'),
        ('Crypto', 'categoria-crypto.html'), ('Commodities', 'categoria-commodities.html'),
-       ('Impara la Finanza', 'impara-finanza.html'), ('Glossario', 'glossario.html'), ('Newsletter', 'newsletter.html')]
+       ('Impara la Finanza', 'impara-finanza.html'), ('Glossario', 'glossario.html'), ('Analisi Tecnica', 'analisi-tecnica.html'),
+       ('Newsletter', 'newsletter.html')]
 CTA = ('<section class="nl-cta"><div><b>La settimana dei mercati</b><span>I numeri della settimana, gli articoli da leggere e cosa guardare dopo. '
        'Gratis, in italiano, senza gergo.</span></div><a href="newsletter.html?utm_source=sito&utm_medium=cta&utm_campaign=articolo">Iscriviti alla newsletter &rarr;</a></section>')
 
@@ -184,6 +189,17 @@ def trasforma(d, correlati):
         for v in voci:
             h += '<div class="co-i"><span>%s</span><b>%s</b>%s</div>' % (v[0], v[1], '<em>%s</em>' % v[2] if len(v) > 2 else '')
         b = b.replace(m.group(0), h + '</div>')
+    # --- grafico tecnico (posizione = posizione del commento)
+    for m in re.finditer(r'<!--\s*GRAFICO\s*\|\s*([^|]+?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*-->', b):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('tecnica', B + 'impagina-tecnica.py')
+        tec = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(tec)
+        giorno = datetime.date.fromisoformat(m.group(2))
+        mt = tec.analizza(*tec.cerca(m.group(1)), tec.ufficiali(), fino_a=giorno)   # si ferma se manca la seduta
+        if giorno != datetime.datetime.fromisoformat(d['dt']).date():
+            ev.append('GRAFICO: la data %s non coincide con la data dell\'articolo' % giorno)
+        b = b.replace(m.group(0), tec.figura(mt))
     # --- Impara: copia nella colonna (nel testo resta, visibile solo su telefono)
     imp = re.search(r'<div class="info-box">\s*<h3>💡\s*Impara:\s*(.*?)</h3>\s*<p>(.*?)</p>\s*</div>', b, re.S)
     impara = None

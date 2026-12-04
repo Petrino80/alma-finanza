@@ -32,7 +32,7 @@ Claude NON deve chiedere conferma, approvazione o permesso per nessuna di queste
 - Eseguire applica-foto-articolo.py --elenco (mostra foto disponibili)
 - Eseguire converti-home.py e converti-home.py --applica (aggiorna schede homepage)
 - Eseguire impagina-home.py e impagina-home.py --applica (impagina homepage e archivi)
-- Eseguire impagina-tecnica.py --applica (aggiorna il «Quadro dei mercati» di analisi-tecnica.html)
+- Eseguire impagina-tecnica.py --applica (aggiorna quadro dei mercati, titoli di Piazza Affari ed elenco «Il grafico della settimana» di analisi-tecnica.html), impagina-tecnica.py --settimana e --grafico (solo lettura)
 - Qualsiasi script Python di utilità già presente nel progetto
 
 **Ridimensionamento immagini:**
@@ -388,6 +388,37 @@ REGOLE:
   - Mai modificare a mano la pagina dopo --applica: si corregge il testo sorgente e si rigenera, oppure si interviene
     su articolo-d.css / articolo-d.js / impagina-articolo.py.
 
+FASE 2F — «IL GRAFICO DELLA SETTIMANA» (ogni venerdì, dal 4 dicembre 2026):
+  Un articolo in più il venerdì sera (solo se venerdì è giorno di Borsa, altrimenti la settimana salta), scritto
+  DOPO i 3 articoli del giorno e pubblicato con un commit separato: se non passa le verifiche, i 3 articoli del
+  giorno restano online e questo va in output/lavoro/bozze-automatiche/.
+  1. SCELTA: python3 impagina-tecnica.py --settimana elenca mercati e titoli con i segnali della settimana
+     (incrocio delle medie, nuovo massimo o minimo a 52 settimane, media a 200 sedute attraversata, RSI estremo)
+     in ordine di importanza. Si prende il primo con un segnale vero; non lo stesso mercato o titolo delle ultime
+     3 settimane (vedi l'elenco in analisi-tecnica.html#settimana). Se nessuno ha segnali: il movimento settimanale
+     più ampio.
+  2. NUMERI: python3 impagina-tecnica.py --grafico SIMBOLO --al AAAA-MM-GG stampa chiusura, medie, distanze,
+     RSI, massimo e minimo a 52 settimane, ultimo incrocio, variazioni (settimana, 1 mese, da inizio anno) e i
+     segnali: OGNI numero del testo viene da lì (salvare l'uscita in output/lavoro/ e inserirla con lo script
+     dell'articolo, come in FASE 2E). Per gli indici vale anche la chiusura ufficiale del blocco INDICI del giorno.
+  3. TITOLO: inizia SEMPRE con «Il grafico della settimana: » (la pagina Analisi Tecnica trova gli articoli così),
+     es. «Il grafico della settimana: Bitcoin tocca il minimo dell'anno, RSI a 18». Categoria del mercato:
+     Piazza Affari per FTSE MIB e titoli italiani, Wall Street per S&P 500 e Nasdaq 100, Commodities per oro e
+     Brent, Crypto per Bitcoin, Macro/Geopolitica per euro/dollaro, DAX ed Euro Stoxx 50 (categorie di
+     impagina-articolo.py: un nome di categoria diverso non viene riconosciuto).
+  4. STRUTTURA (regole di FASE 2: 5 sezioni, 2 tabelle, 2 info-box, Perché conta, foto nuova):
+     lead con il segnale; <!-- SINTESI -->; subito dopo il blocco <!-- GRAFICO | SIMBOLO | AAAA-MM-GG --> (il
+     grafico lo disegna impagina-articolo.py con i dati Yahoo fino a quella seduta: data = data dell'articolo);
+     sezioni: che cosa mostra il grafico (tendenza, medie, RSI letti con le regole della pagina); che cosa è
+     successo nella settimana (notizie con fonti, link agli articoli del sito); i livelli che contano (massimo e
+     minimo a 52 settimane, le due medie: descritti, non previsti); che cosa il grafico non dice (fondamentali,
+     falsi segnali). Tabelle: gli indicatori; le variazioni. Un info-box «💡 Impara» sullo strumento protagonista
+     con link alla sua scheda (analisi-tecnica.html#tendenza, #media-mobile, #incroci, #supporti, #rsi, #volumi,
+     #candele, #drawdown).
+  5. LINGUAGGIO: descrive, non consiglia. Mai «comprare», «vendere», «obiettivo di prezzo», «è il momento di»,
+     «segnale d'acquisto»; ogni scenario al condizionale e con il ricordo che il grafico non prevede il futuro.
+  6. Dopo la pubblicazione: python3 impagina-tecnica.py --applica (aggiunge l'articolo all'elenco della pagina).
+
 FASE 2E — VERIFICA DEI DATI PRIMA DI PUBBLICARE (obbligatoria, dal 21 novembre 2026):
   1. Estrarre il testo visibile di ogni articolo dall'HTML impaginato e confrontare OGNI numero con i dati
      dello script: chiusure, punti, variazioni giornaliere e settimanali, livelli di VIX, rendimenti,
@@ -453,8 +484,11 @@ Design: Modern Minimal con switch light/dark.
       52 settimane e incroci delle medie di 9 mercati, solo su sedute chiuse; confronta FTSE MIB,
       S&P 500 e gli altri indici con le chiusure ufficiali dei blocchi INDICI degli articoli e scarta
       il mercato se non tornano. Deve stampare 9 righe "✓" con la data dell'ultima seduta: un "✗"
-      va guardato prima di pubblicare. Il blocco <!-- QUADRO --> di analisi-tecnica.html è generato:
-      non modificarlo a mano (il resto della pagina, guida e regole, si modifica normalmente).
+      va guardato prima di pubblicare. Poi fa lo stesso con 15 titoli di Piazza Affari (un titolo esce
+      solo se la sua chiusura è della stessa seduta del FTSE MIB: almeno 10 "✓", altrimenti si ferma)
+      e rifà l'elenco degli articoli «Il grafico della settimana». I blocchi <!-- QUADRO -->,
+      <!-- TITOLI --> e <!-- SETTIMANA --> di analisi-tecnica.html sono generati: non modificarli a
+      mano (il resto della pagina, guida e regole, si modifica normalmente).
 
    ⛔ NON modificare a mano primo piano, sezioni giorno, blocco archivio e pagine archivio-*.html:
       sono generati e alla prossima esecuzione verrebbero riscritti. Per correggere una scheda
@@ -911,7 +945,8 @@ Sia per homepage che per nuovi articoli usa il design Minimal Modern con possibi
 - [ ] homepage con al massimo 10 giornate; la più vecchia spostata nell'archivio mensile, nessun articolo perso (FASE 3g)
 - [ ] blocco Archivio: conteggio articoli ricalcolato, pillole dei 4 mesi più recenti, pulsante "Mostra i giorni precedenti"
 - [ ] sitemap.xml aggiornata e valida come XML
-- [ ] impagina-tecnica.py --applica eseguito: 9 mercati "✓" con la data della seduta di oggi
+- [ ] impagina-tecnica.py --applica eseguito: 9 mercati e almeno 10 titoli "✓" con la data della seduta di oggi
+- [ ] venerdì: «Il grafico della settimana» pubblicato (FASE 2F) o, se non passa le verifiche, in bozze-automatiche
 - [ ] impagina-home.py --applica eseguito senza errori; il numero di schede verificate è quello di ieri più gli articoli di oggi
 - [ ] giorno della settimana giusto negli articoli e nelle pagine categoria (ricavato dalla data)
 - [ ] UNA sola data per articolo, quella dei dati usati, identica su riquadro, articolo, nome file, pagine categoria e sitemap; nessuna riga "DATE DIVERSE" per gli articoli di oggi

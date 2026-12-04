@@ -34,8 +34,10 @@ Questa regola si applica a: articoli, titoli, card homepage, info-box, sezione "
 - Mai grafici o serie inventati: se la serie non torna con la chiusura ufficiale la scheda esce senza grafico
 
 ## Analisi Tecnica (dal 4 dicembre 2026)
-- Pagina `analisi-tecnica.html` (menu «Analisi Tecnica» di tutto il sito): «Quadro dei mercati» + regole di lettura + guida agli strumenti + limiti
-- Il blocco `<!-- QUADRO -->` è generato da `python3 impagina-tecnica.py --applica` (9 mercati, dati Yahoo, solo sedute chiuse, confronto con le chiusure ufficiali): si riesegue a ogni aggiornamento serale, mai a mano
+- Pagina `analisi-tecnica.html` (menu «Analisi Tecnica» di tutto il sito e della testata degli articoli D): «Quadro dei mercati» + regole di lettura + titoli di Piazza Affari + «Il grafico della settimana» + guida agli strumenti + limiti
+- I blocchi `<!-- QUADRO -->` (9 mercati, confronto con le chiusure ufficiali), `<!-- TITOLI -->` (15 titoli del FTSE MIB, solo se della stessa seduta del FTSE MIB) e `<!-- SETTIMANA -->` (elenco degli articoli della serie) sono generati da `python3 impagina-tecnica.py --applica` (dati Yahoo, solo sedute chiuse): si riesegue a ogni aggiornamento serale, mai a mano
+- «Il grafico della settimana» (dal 4 dicembre 2026): articolo del venerdì, titolo che inizia con «Il grafico della settimana: », soggetto scelto con `impagina-tecnica.py --settimana`, numeri da `--grafico SIMBOLO --al DATA`, grafico nel testo col blocco `<!-- GRAFICO | SIMBOLO | AAAA-MM-GG -->` di `impagina-articolo.py`. Dettagli in FASE 2F del Master Prompt
+- Stili dei grafici tecnici in `articolo-d.css`, riquadro dei valori in `articolo-d.js` (condivisi da pagina e articoli)
 - Regole fisse dichiarate nella pagina: tendenza da prezzo e medie a 50/200 sedute, RSI 14 (70/30), incroci delle medie, massimi e minimi a 52 settimane. Descrivono il grafico, non prevedono: mai trasformarle in consigli
 
 ## Glossario Finanziario (glossario.html)
