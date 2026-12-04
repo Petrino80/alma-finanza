@@ -173,8 +173,20 @@ def cerca(sim):
     raise SystemExit("simbolo %s non presente fra MERCATI e TITOLI" % sim)
 
 
-def analizza(sim, nome, gruppo, dec, unita, anno, uff, fino_a=None):
+def tendenza(p, a, b):
+    """Regola fissa dichiarata nella pagina."""
+    if p > b and a > b:
+        return ("su", "Rialzista", "prezzo sopra la media a 200 sedute e media a 50 sopra quella a 200")
+    if p < b and a < b:
+        return ("giu", "Ribassista", "prezzo sotto la media a 200 sedute e media a 50 sotto quella a 200")
+    return ("mista", "Incerta", "prezzo e medie danno segnali opposti")
+
+
+def analizza(sim, nome, gruppo, dec, unita, anno, uff, fino_a=None, entro=None):
+    """fino_a: l'ultima seduta deve essere quel giorno; entro: ultima seduta non oltre quel giorno (newsletter)."""
     serie = scarica(sim)
+    if entro:
+        serie = [x for x in serie if x[0] <= entro]
     if fino_a:
         serie = [x for x in serie if x[0] <= fino_a]
         if not serie or serie[-1][0] != fino_a:
@@ -186,6 +198,8 @@ def analizza(sim, nome, gruppo, dec, unita, anno, uff, fino_a=None):
     assert len(v) > 400, "%s: serie troppo corta (%d sedute)" % (nome, len(v))
     ultimo = date[-1]
     eta = (datetime.date.today() - ultimo).days
+    if entro:
+        eta = (entro - ultimo).days
     if eta > 7 and not fino_a:
         raise ValueError("ultima chiusura del %s, più vecchia di 7 giorni" % ultimo)
     # confronto con la chiusura ufficiale (blocchi INDICI degli articoli)
@@ -225,13 +239,7 @@ def analizza(sim, nome, gruppo, dec, unita, anno, uff, fino_a=None):
         return (p / v[-1 - k] - 1) * 100 if len(v) > k else None
     inizio_anno = [c for d, c in serie if d.year < ultimo.year]
     da_inizio = (p / inizio_anno[-1] - 1) * 100 if inizio_anno else None
-    # tendenza: regola fissa
-    if p > b and a > b:
-        tend = ("su", "Rialzista", "prezzo sopra la media a 200 sedute e media a 50 sopra quella a 200")
-    elif p < b and a < b:
-        tend = ("giu", "Ribassista", "prezzo sotto la media a 200 sedute e media a 50 sotto quella a 200")
-    else:
-        tend = ("mista", "Incerta", "prezzo e medie danno segnali opposti")
+    tend = tendenza(p, a, b)
     # segnali delle sedute dell'ultima settimana (date successive a 7 giorni prima dell'ultima)
     sett = [i for i in range(len(v)) if date[i] > ultimo - datetime.timedelta(days=7)]
     eventi = []
@@ -252,6 +260,8 @@ def analizza(sim, nome, gruppo, dec, unita, anno, uff, fino_a=None):
     if r >= 70 or r <= 30:
         eventi.append((2, "RSI a %s (%s)" % (it(r, 0), "ipercomprato" if r >= 70 else "ipervenduto")))
     var_sett = (p / v[sett[0] - 1] - 1) * 100
+    k = sett[0] - 1
+    tend_prima = tendenza(v[k], m50[k], m200[k])        # tendenza alla vigilia della settimana
     zona = ("ipercomprato", "Ipercomprato") if r >= 70 else (("ipervenduto", "Ipervenduto") if r <= 30 else ("neutra", "Neutra"))
     return {
         "sim": sim, "nome": nome, "gruppo": gruppo, "dec": dec, "unita": unita, "anno": anno,
@@ -259,7 +269,7 @@ def analizza(sim, nome, gruppo, dec, unita, anno, uff, fino_a=None):
         "ultimo": ultimo, "p": p, "a": a, "b": b, "r": r, "massimo": massimo, "minimo": minimo,
         "d_mass": d_mass, "d_min": d_min, "incrocio": incrocio, "var1m": var(21), "da_inizio": da_inizio,
         "tend": tend, "zona": zona, "controllo": controllo,
-        "eventi": eventi, "var_sett": var_sett, "inizio_sett": date[sett[0]],
+        "eventi": eventi, "var_sett": var_sett, "inizio_sett": date[sett[0]], "tend_prima": tend_prima,
     }
 
 
