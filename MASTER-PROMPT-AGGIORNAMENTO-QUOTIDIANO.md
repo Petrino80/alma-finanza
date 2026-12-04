@@ -32,6 +32,7 @@ Claude NON deve chiedere conferma, approvazione o permesso per nessuna di queste
 - Eseguire applica-foto-articolo.py --elenco (mostra foto disponibili)
 - Eseguire converti-home.py e converti-home.py --applica (aggiorna schede homepage)
 - Eseguire impagina-home.py e impagina-home.py --applica (impagina homepage e archivi)
+- Eseguire impagina-tecnica.py --applica (aggiorna il «Quadro dei mercati» di analisi-tecnica.html)
 - Qualsiasi script Python di utilità già presente nel progetto
 
 **Ridimensionamento immagini:**
@@ -442,6 +443,18 @@ Design: Modern Minimal con switch light/dark.
    in testata, assegna data-cat alle schede, toglie i doppioni e aggiorna la sitemap.
    Il GIORNO DELLA SETTIMANA lo ricava dalla data (AAAA-MM-GG): se nel commento è sbagliato
    lo corregge da solo. La DATA invece deve essere giusta: controllala.
+
+   3. Aggiorna il quadro della pagina Analisi Tecnica (dal 4 dicembre 2026), DOPO la chiusura di
+      Wall Street:
+
+         python3 impagina-tecnica.py --applica
+
+      Calcola da Yahoo Finance medie mobili a 50 e 200 sedute, RSI a 14 sedute, massimi e minimi a
+      52 settimane e incroci delle medie di 9 mercati, solo su sedute chiuse; confronta FTSE MIB,
+      S&P 500 e gli altri indici con le chiusure ufficiali dei blocchi INDICI degli articoli e scarta
+      il mercato se non tornano. Deve stampare 9 righe "✓" con la data dell'ultima seduta: un "✗"
+      va guardato prima di pubblicare. Il blocco <!-- QUADRO --> di analisi-tecnica.html è generato:
+      non modificarlo a mano (il resto della pagina, guida e regole, si modifica normalmente).
 
    ⛔ NON modificare a mano primo piano, sezioni giorno, blocco archivio e pagine archivio-*.html:
       sono generati e alla prossima esecuzione verrebbero riscritti. Per correggere una scheda
@@ -898,6 +911,7 @@ Sia per homepage che per nuovi articoli usa il design Minimal Modern con possibi
 - [ ] homepage con al massimo 10 giornate; la più vecchia spostata nell'archivio mensile, nessun articolo perso (FASE 3g)
 - [ ] blocco Archivio: conteggio articoli ricalcolato, pillole dei 4 mesi più recenti, pulsante "Mostra i giorni precedenti"
 - [ ] sitemap.xml aggiornata e valida come XML
+- [ ] impagina-tecnica.py --applica eseguito: 9 mercati "✓" con la data della seduta di oggi
 - [ ] impagina-home.py --applica eseguito senza errori; il numero di schede verificate è quello di ieri più gli articoli di oggi
 - [ ] giorno della settimana giusto negli articoli e nelle pagine categoria (ricavato dalla data)
 - [ ] UNA sola data per articolo, quella dei dati usati, identica su riquadro, articolo, nome file, pagine categoria e sitemap; nessuna riga "DATE DIVERSE" per gli articoli di oggi

@@ -33,6 +33,11 @@ Questa regola si applica a: articoli, titoli, card homepage, info-box, sezione "
 - Newsletter (Brevo, pagine `newsletter.html`, `newsletter-confermata.html`, `privacy.html`): link "Newsletter" nella testata e box "Iscriviti" a fine articolo generati da `impagina-articolo.py`; fascia newsletter in homepage generata da `impagina-home.py`. Mai nome o dati personali del proprietario nelle pagine: solo "Alma Finanza", P. IVA e città
 - Mai grafici o serie inventati: se la serie non torna con la chiusura ufficiale la scheda esce senza grafico
 
+## Analisi Tecnica (dal 4 dicembre 2026)
+- Pagina `analisi-tecnica.html` (menu «Analisi Tecnica» di tutto il sito): «Quadro dei mercati» + regole di lettura + guida agli strumenti + limiti
+- Il blocco `<!-- QUADRO -->` è generato da `python3 impagina-tecnica.py --applica` (9 mercati, dati Yahoo, solo sedute chiuse, confronto con le chiusure ufficiali): si riesegue a ogni aggiornamento serale, mai a mano
+- Regole fisse dichiarate nella pagina: tendenza da prezzo e medie a 50/200 sedute, RSI 14 (70/30), incroci delle medie, massimi e minimi a 52 settimane. Descrivono il grafico, non prevedono: mai trasformarle in consigli
+
 ## Glossario Finanziario (glossario.html)
 - Ogni termine tecnico inglese usato negli articoli deve essere presente nel glossario
 - Ad ogni aggiornamento quotidiano, i nuovi termini vengono aggiunti automaticamente al glossario
