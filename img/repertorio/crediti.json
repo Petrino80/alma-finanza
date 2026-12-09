@@ -1917,5 +1917,19 @@
       "trading notturno",
       "new york"
     ]
+  },
+  "bitcoin-mining-farm": {
+    "file": "bitcoin-mining-farm.jpg",
+    "soggetto": "Un capannone di mining di Bitcoin: file di macchine che elaborano le transazioni della rete, con le spie verdi accese",
+    "autore": "Marko Ahtisaari",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Bitcoin_mining_farm.jpg",
+    "temi": [
+      "bitcoin",
+      "crypto",
+      "criptovalute",
+      "mining",
+      "blockchain"
+    ]
   }
 }
