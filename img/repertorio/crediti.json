@@ -1871,5 +1871,51 @@
       "analisti",
       "raccomandazione"
     ]
+  },
+  "nyse-albero-natale-neve": {
+    "file": "nyse-albero-natale-neve.jpg",
+    "soggetto": "La facciata del New York Stock Exchange e l'albero di Natale di Broad Street durante una nevicata",
+    "autore": "Anthony Quintano",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Christmas_Tree_Snowstorm_2020_(50732619158).jpg",
+    "temi": [
+      "wall street",
+      "nyse",
+      "new york",
+      "natale",
+      "dicembre",
+      "borsa usa"
+    ]
+  },
+  "mirafiori-ingresso": {
+    "file": "mirafiori-ingresso.jpg",
+    "soggetto": "L'ingresso principale dello stabilimento Fiat di Mirafiori a Torino, con i marchi Lancia, Fiat e Alfa Romeo (foto precedente alla nascita di Stellantis)",
+    "autore": "Pablo García Roza",
+    "licenza": "CC BY-SA 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:F%C3%A1brica_FIAT_Mirafiori,_Puerta_principal.JPG",
+    "temi": [
+      "stellantis",
+      "mirafiori",
+      "fiat",
+      "torino",
+      "auto",
+      "automotive",
+      "piazza affari"
+    ]
+  },
+  "nyse-notte": {
+    "file": "nyse-notte.jpg",
+    "soggetto": "La facciata del New York Stock Exchange illuminata di notte",
+    "autore": "Georgio",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:NYSE_lit_up_at_night_(3122761205).jpg",
+    "temi": [
+      "wall street",
+      "nyse",
+      "notte",
+      "orari di borsa",
+      "trading notturno",
+      "new york"
+    ]
   }
 }
