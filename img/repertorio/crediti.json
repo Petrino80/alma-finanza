@@ -1961,5 +1961,34 @@
       "difesa",
       "frequency electronics"
     ]
+  },
+  "supermercato-prezzi-florida": {
+    "file": "supermercato-prezzi-florida.jpg",
+    "soggetto": "Prezzi esposti sul banco della verdura di un supermercato Publix a Clearwater, in Florida",
+    "autore": "MatthewHoobin",
+    "licenza": "CC0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Parsley_for_99_cents,_and_other_vegetables,_in_supermarket_in_Clearwater,_Florida,_US_on_25_September_2020.jpg",
+    "temi": [
+      "inflazione",
+      "prezzi al consumo",
+      "cpi",
+      "consumi usa",
+      "supermercato",
+      "stati uniti"
+    ]
+  },
+  "blackberry-waterloo-campus": {
+    "file": "blackberry-waterloo-campus.jpg",
+    "soggetto": "Il campus di BlackBerry a Waterloo, in Canada",
+    "autore": "Michael Pereira",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:BlackBerry_Limited_Waterloo_Campus.jpg",
+    "temi": [
+      "blackberry",
+      "qnx",
+      "canada",
+      "tecnologia",
+      "software"
+    ]
   }
 }
