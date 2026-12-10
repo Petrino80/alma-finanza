@@ -1931,5 +1931,20 @@
       "mining",
       "blockchain"
     ]
+  },
+  "fed-eccles-facciata": {
+    "file": "fed-eccles-facciata.jpg",
+    "soggetto": "La facciata dell'Eccles Building a Washington, sede del Consiglio dei governatori della Federal Reserve",
+    "autore": "Federal Reserve",
+    "licenza": "Pubblico dominio",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+    "temi": [
+      "fed",
+      "federal reserve",
+      "tassi",
+      "banca centrale",
+      "warsh",
+      "fomc"
+    ]
   }
 }
