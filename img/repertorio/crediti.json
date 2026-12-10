@@ -1946,5 +1946,20 @@
       "warsh",
       "fomc"
     ]
+  },
+  "satellite-gps-iii": {
+    "file": "satellite-gps-iii.jpg",
+    "soggetto": "Illustrazione di un satellite GPS di terza generazione (Block IIIA) in orbita",
+    "autore": "U.S. Air Force",
+    "licenza": "Pubblico dominio",
+    "fonte": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg",
+    "temi": [
+      "gps",
+      "satelliti",
+      "spazio",
+      "orologi atomici",
+      "difesa",
+      "frequency electronics"
+    ]
   }
 }
