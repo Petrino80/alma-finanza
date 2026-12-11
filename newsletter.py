@@ -40,6 +40,10 @@ FONT = "'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,Helvetica,sans
 FONT_T = "'Manrope'," + FONT
 
 
+def al_(g):
+    return "all'" if g in (1, 8, 11) else "al "
+
+
 def testo(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
 
@@ -288,7 +292,7 @@ def componi(a, giorni, righe, par, lun, ultimo, campagna):
         tab = ""
         rifv = righe[0][4]
         estesa = lun.weekday() != 0 or (ultimo - lun).days > 6
-        intest = "Dal %d %s" % (rifv.day, MESI[rifv.month - 1][:3]) if estesa else "Settimana"
+        intest = "Dal %s %s" % ("1°" if rifv.day == 1 else rifv.day, MESI[rifv.month - 1][:3]) if estesa else "Settimana"
         for nome, chius, sett, _, _ in righe:
             col = "#059669" if sett >= 0 else "#dc2626"
             tab += ('<tr><td style="padding:11px 0;border-bottom:1px solid %s;font:600 15px %s;color:%s">%s</td>'
@@ -337,16 +341,16 @@ def componi(a, giorni, righe, par, lun, ultimo, campagna):
                        RIGA, FONT, COL[k], SEG[k], m["tend"][1], prima, RIGA, FONT, INK2, rsi))
         R.append('<tr><td style="padding:10px 28px 0"><table role="presentation" width="100%%" cellpadding="0" cellspacing="0">'
                  '<tr><td %s>Mercato</td><td %s>Tendenza</td><td align="right" %s>RSI 14</td></tr>%s</table></td></tr>' % (th, th, th, tab))
-        T.append("\nIL QUADRO TECNICO (chiusure al %d %s)\n" % (gg.day, MESI[gg.month - 1]) + "\n".join(
+        T.append("\nIL QUADRO TECNICO (chiusure %s%d %s)\n" % (al_(gg.day), gg.day, MESI[gg.month - 1]) + "\n".join(
             "%s: %s%s, RSI %s" % (m["nome"], m["tend"][1].lower(), " (la settimana prima %s)" % m["tend_prima"][1].lower() if m["tend_prima"][1] != m["tend"][1] else "", it(m["r"], 0))
             for m in ms) + "\n")
         if segnali:
             R.append('<tr><td style="padding:16px 28px 0"><div style="font:700 13px %s;color:%s;padding-bottom:4px">I segnali della settimana</div>%s</td></tr>' % (
                 FONT, INK, "".join('<div style="font:400 14px/1.5 %s;color:%s;padding:3px 0"><b style="color:%s">%s</b>: %s</div>' % (FONT, INK2, INK, e(n), e(t)) for _, n, t in segnali)))
             T.append("Segnali della settimana:\n" + "\n".join("- %s: %s" % (n, t) for _, n, t in segnali) + "\n")
-        R.append('<tr><td style="padding:12px 28px 0;font:400 12.5px/1.5 %s;color:#94a3b8">Chiusure al %d %s, dati Yahoo Finance. Descrive l\'andamento passato dei prezzi: non è una previsione né un consiglio. '
+        R.append('<tr><td style="padding:12px 28px 0;font:400 12.5px/1.5 %s;color:#94a3b8">Chiusure %s%d %s, dati Yahoo Finance. Descrive l\'andamento passato dei prezzi: non è una previsione né un consiglio. '
                  '<a href="%s" style="font-weight:700;color:#0f766e;text-decoration:none;white-space:nowrap">Tutti i grafici &rarr;</a></td></tr>'
-                 % (FONT, gg.day, MESI[gg.month - 1], at("#quadro")))
+                 % (FONT, al_(gg.day), gg.day, MESI[gg.month - 1], at("#quadro")))
         T.append("Descrive l'andamento passato dei prezzi: non è una previsione né un consiglio. Tutti i grafici: %s\n" % at())
 
     # --- cosa abbiamo imparato (Impara la Finanza e glossario)
