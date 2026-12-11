@@ -17,6 +17,17 @@
 
   <!-- Articoli 11 dicembre 2026 -->
   <url>
+      <loc>https://www.almafinanza.com/articolo-piazza-affari-11dic-grafico-della-settimana-ftse-mib-death-cross.html</loc>
+      <lastmod>2026-12-11</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-11</news:publication_date>
+          <news:title>Il grafico della settimana: il FTSE MIB scende sotto la media a 200 sedute dopo il Death Cross (incrocio della morte)</news:title>
+      </news:news>
+  </url>
+  <url>
       <loc>https://www.almafinanza.com/articolo-tech-11dic-broadcom-conti-ai-245-per-cento-titolo-rimbalza.html</loc>
       <lastmod>2026-12-11</lastmod>
       <changefreq>never</changefreq>
