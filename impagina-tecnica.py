@@ -425,10 +425,10 @@ def figura(m):
     return ('<figure class="gt"><header><div><h4>%s: gli ultimi 12 mesi</h4><p>%s · chiusure giornaliere</p></div>%s</header>'
             '<div class="lg"><span class="k-p">Prezzo</span><span class="k-a">Media 50 sedute</span><span class="k-b">Media 200 sedute</span></div>'
             '<div class="cw">%s<div class="tt" hidden></div></div>'
-            '<figcaption>Fonte: Yahoo Finance, chiusure fino al %s. Medie mobili semplici a 50 e 200 sedute; il pallino segna '
+            '<figcaption>Fonte: Yahoo Finance, chiusure fino %s. Medie mobili semplici a 50 e 200 sedute; il pallino segna '
             'l\'ultimo incrocio delle medie, se cade nei 12 mesi. Le regole con cui leggiamo i segnali sono nella pagina '
             '<a href="analisi-tecnica.html#regole">Analisi Tecnica</a>.</figcaption></figure>'
-            % (html.escape(m["nome"]), html.escape(m["unita"]), pill("t-" + m["tend"][0], m["tend"][1]), grafico(m), data_lunga(m["ultimo"])))
+            % (html.escape(m["nome"]), html.escape(m["unita"]), pill("t-" + m["tend"][0], m["tend"][1]), grafico(m), ("all'" if m["ultimo"].day in (1, 8, 11) else "al ") + data_lunga(m["ultimo"])))
 
 
 def settimana():

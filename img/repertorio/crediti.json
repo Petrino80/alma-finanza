@@ -2004,5 +2004,64 @@
       "auto di lusso",
       "supercar"
     ]
+  },
+  "chevron-raffineria-richmond": {
+    "file": "chevron-raffineria-richmond.jpg",
+    "soggetto": "La raffineria Chevron di Richmond, in California, vista da East Richmond Heights",
+    "autore": "Bastique",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chevron_Richmond_Refinery_viewed_from_Mira_Vista_Field.jpg",
+    "temi": [
+      "petrolio",
+      "chevron",
+      "raffineria",
+      "wti",
+      "energia",
+      "wall street"
+    ]
+  },
+  "enilive-stazione-cuneo": {
+    "file": "enilive-stazione-cuneo.jpg",
+    "soggetto": "Una stazione di rifornimento Enilive (gruppo Eni) a Cuneo, di notte",
+    "autore": "Paolitosss",
+    "licenza": "CC BY 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Enilive_Cuneo_Notte.jpg",
+    "temi": [
+      "eni",
+      "enilive",
+      "carburanti",
+      "petrolio",
+      "piazza affari",
+      "energia italia"
+    ]
+  },
+  "broadcom-sede-san-jose": {
+    "file": "broadcom-sede-san-jose.jpg",
+    "soggetto": "La sede di Broadcom a San Jose, in California",
+    "autore": "Coolcaesar",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Broadcom_Headquarters_San_Jose.jpg",
+    "temi": [
+      "broadcom",
+      "chip",
+      "semiconduttori",
+      "ai",
+      "nasdaq",
+      "california"
+    ]
+  },
+  "palazzo-mezzanotte-ingresso": {
+    "file": "palazzo-mezzanotte-ingresso.jpg",
+    "soggetto": "L'ingresso di Palazzo Mezzanotte, sede della Borsa di Milano",
+    "autore": "Paolobon140",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Borsa_di_Milano_Ingresso_del_Palazzo_Mezzanotte.jpg",
+    "temi": [
+      "piazza affari",
+      "borsa milano",
+      "ftse mib",
+      "analisi tecnica",
+      "italia"
+    ]
   }
 }
