@@ -1990,5 +1990,19 @@
       "tecnologia",
       "software"
     ]
+  },
+  "maserati-mc20-iaa-2021": {
+    "file": "maserati-mc20-iaa-2021.jpg",
+    "soggetto": "Una Maserati MC20 esposta al salone IAA di Monaco di Baviera nel 2021",
+    "autore": "Alexander Migl",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_IAA_2021_1X7A0087.jpg",
+    "temi": [
+      "maserati",
+      "mc20",
+      "stellantis",
+      "auto di lusso",
+      "supercar"
+    ]
   }
 }
