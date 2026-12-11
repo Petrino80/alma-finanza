@@ -2063,5 +2063,22 @@
       "analisi tecnica",
       "italia"
     ]
+  },
+  "euro-skulptur-eurotower": {
+    "file": "euro-skulptur-eurotower.jpg",
+    "soggetto": "La scultura dell'euro davanti all'Eurotower, a Francoforte",
+    "autore": "Ra'ike (Wikipedia)",
+    "licenza": "CC BY-SA 3.0 de",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Euro-Skulptur,_Frankfurt_am_Main_(2019).jpg",
+    "temi": [
+      "bce",
+      "banca centrale europea",
+      "euro",
+      "tassi",
+      "mutui",
+      "euribor",
+      "francoforte",
+      "politica monetaria"
+    ]
   }
 }
