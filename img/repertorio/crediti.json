@@ -2080,5 +2080,51 @@
       "francoforte",
       "politica monetaria"
     ]
+  },
+  "moderna-fiala-vaccino": {
+    "file": "moderna-fiala-vaccino.jpg",
+    "soggetto": "Una fiala del vaccino di Moderna contro il Covid-19, nel dicembre 2020",
+    "autore": "Senior Airman Madeline Herzog (U.S. Air Force)",
+    "licenza": "pubblico dominio",
+    "fonte": "https://commons.wikimedia.org/wiki/File:A_vial_of_Moderna_COVID-19_vaccine_201229-F-ZB805-0008Y.jpg",
+    "temi": [
+      "moderna",
+      "vaccini",
+      "mrna",
+      "biotech",
+      "farmaceutici",
+      "wall street"
+    ]
+  },
+  "stellantis-windsor-assembly": {
+    "file": "stellantis-windsor-assembly.jpg",
+    "soggetto": "Lo stabilimento di assemblaggio di Windsor, in Ontario (Canada), oggi del gruppo Stellantis, in una foto del 2006",
+    "autore": "Decimal10",
+    "licenza": "CC BY-SA 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Windsor_Assembly_Plant_1.jpg",
+    "temi": [
+      "stellantis",
+      "windsor",
+      "canada",
+      "chrysler",
+      "stabilimento",
+      "automotive",
+      "piazza affari"
+    ]
+  },
+  "nyse-albero-natale-wall-street": {
+    "file": "nyse-albero-natale-wall-street.jpg",
+    "soggetto": "L'albero di Natale e la facciata del New York Stock Exchange illuminata per le feste, visti da Wall Street",
+    "autore": "Billie Grace Ward",
+    "licenza": "CC0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:NYSE_Christmas_Tree_from_Wall_Street_(50742476297).jpg",
+    "temi": [
+      "wall street",
+      "nyse",
+      "new york",
+      "natale",
+      "dicembre",
+      "borsa usa"
+    ]
   }
 }
