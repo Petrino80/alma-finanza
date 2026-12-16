@@ -2126,5 +2126,54 @@
       "dicembre",
       "borsa usa"
     ]
+  },
+  "fonderia-operai": {
+    "file": "fonderia-operai.jpg",
+    "soggetto": "Operai con tute ignifughe e visiere al lavoro in una fonderia, con metallo fuso incandescente",
+    "autore": "Quang Vuong",
+    "licenza": "Pexels License",
+    "fonte": "https://www.pexels.com/photo/industrial-workers-at-a-foundry-pouring-hot-metal-29442945/",
+    "temi": [
+      "produzione industriale",
+      "prezzi alla produzione",
+      "ppi",
+      "economia usa",
+      "manifattura",
+      "acciaio",
+      "fonderia"
+    ]
+  },
+  "satellite-orbita": {
+    "file": "satellite-orbita.jpg",
+    "soggetto": "Un satellite artificiale in orbita terrestre bassa, con la curvatura della Terra e le nuvole sullo sfondo",
+    "autore": "SpaceX",
+    "licenza": "Pexels License",
+    "fonte": "https://www.pexels.com/photo/white-outer-space-satellite-586056/",
+    "temi": [
+      "spazio",
+      "satellite",
+      "aerospazio",
+      "esa",
+      "leonardo",
+      "orbita",
+      "tecnologia spaziale"
+    ]
+  },
+  "esa-sede-parigi": {
+    "file": "esa-sede-parigi.jpg",
+    "soggetto": "La sede principale dell'Agenzia Spaziale Europea (ESA) a Parigi, nel 15° arrondissement, con le bandiere dei 22 stati membri",
+    "autore": "ESA/M. Trovatello",
+    "licenza": "CC BY-SA 3.0 IGO",
+    "fonte": "https://commons.wikimedia.org/wiki/File:ESA_Headquarters_in_Paris,_France.JPG",
+    "temi": [
+      "esa",
+      "agenzia spaziale europea",
+      "parigi",
+      "aerospazio",
+      "spazio",
+      "ministeriale",
+      "europa",
+      "leonardo"
+    ]
   }
 }

@@ -15,6 +15,41 @@
       <priority>0.3</priority>
   </url>
 
+  <!-- Articoli 15 dicembre 2026 -->
+  <url>
+      <loc>https://www.almafinanza.com/articolo-wall-street-15dic-sp500-ppi-nvidia-calo.html</loc>
+      <lastmod>2026-12-15</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-15</news:publication_date>
+          <news:title>S&amp;P 500 −1,30% con il PPI (Indice dei Prezzi alla Produzione) di novembre: Nvidia cede il 3,56%, Dow Jones sotto quota 48.000</news:title>
+      </news:news>
+  </url>
+  <url>
+      <loc>https://www.almafinanza.com/articolo-corporate-15dic-leonardo-ministeriale-esa-spazio-europa.html</loc>
+      <lastmod>2026-12-15</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-15</news:publication_date>
+          <news:title>Leonardo e la Ministeriale ESA (Agenzia Spaziale Europea) a Roma: l'Italia alla guida dell'Europa nello spazio</news:title>
+      </news:news>
+  </url>
+  <url>
+      <loc>https://www.almafinanza.com/articolo-piazza-affari-15dic-ftse-mib-leonardo-ministeriale-esa.html</loc>
+      <lastmod>2026-12-15</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-15</news:publication_date>
+          <news:title>FTSE MIB −1,16% a 48.685,50 punti: Leonardo spicca con la Ministeriale ESA a Roma, ENI e Stellantis ancora giù</news:title>
+      </news:news>
+  </url>
+
   <!-- Articoli 14 dicembre 2026 -->
   <url>
       <loc>https://www.almafinanza.com/articolo-corporate-14dic-moderna-vaccino-melanoma-titolo-670-per-cento-conti-dubbi.html</loc>
@@ -5582,67 +5617,67 @@
 
   <url>
       <loc>https://www.almafinanza.com/archivio.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-10.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-09.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-08.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-07.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-06.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-05.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-04.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-03.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-02.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-11.html</loc>
-      <lastmod>2026-12-15</lastmod>
+      <lastmod>2026-12-16</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
