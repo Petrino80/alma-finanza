@@ -210,10 +210,18 @@ e il credito fotografico si stampa da solo sotto l'immagine (obbligatorio per le
    # applica la foto e scrivi la firma
    python3 applica-foto-articolo.py <articolo>.html --foto piazza-affari --data 2026-09-02T17:50
 
-   Corrispondenze tipiche:
-     piazza-affari   → articoli su FTSE MIB / Borsa di Milano
-     nyse            → articoli su Wall Street / S&P 500 / Dow / Nasdaq
-     fed             → articoli su tassi, Fed, inflazione, banche centrali
+   REGOLA PRINCIPALE — FOTO DEL TITOLO O TEMA PROTAGONISTA (non della piazza generica):
+   Per gli articoli di chiusura di Wall Street e Piazza Affari scegli SEMPRE la foto più
+   specifica al titolo o al tema dominante della seduta, non la veduta generica della borsa.
+   Se la giornata è dominata da Nvidia → foto chip/semiconduttori; da Stellantis → auto/fabbrica;
+   da Leonardo/difesa → aerospazio/difesa; da BCE/tassi → banca centrale; da petrolio → raffineria.
+   Le foto generiche nyse / piazza-affari / palazzo-mezzanotte sono un RIPIEGO — usale solo
+   quando la seduta non ha un tema o un titolo protagonista identificabile.
+
+   Corrispondenze per fallback (nessun titolo/tema dominante):
+     piazza-affari   → FTSE MIB generico, nessun titolo protagonista
+     nyse            → Wall Street generica, nessun titolo protagonista
+     fed             → tassi, Fed, inflazione, banche centrali
      petrolio        → petrolio, Brent, WTI, energia, Stretto di Hormuz, geopolitica
      semiconduttori  → chip, tech, AI, Nvidia, STM
 

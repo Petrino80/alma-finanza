@@ -2175,5 +2175,49 @@
       "europa",
       "leonardo"
     ]
+  },
+  "amd-ryzen-processore": {
+    "file": "amd-ryzen-processore.jpg",
+    "soggetto": "Un processore AMD Ryzen 9 7900X",
+    "autore": "CristoCalis",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_9_7900X.jpg",
+    "temi": [
+      "amd",
+      "chip",
+      "semiconduttori",
+      "processori",
+      "wall street",
+      "nasdaq"
+    ]
+  },
+  "brunello-cucinelli-venezia": {
+    "file": "brunello-cucinelli-venezia.jpg",
+    "soggetto": "L'ingresso del negozio Brunello Cucinelli a Venezia",
+    "autore": "Airin 91",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Brunello_Cucinelli_Venezia.jpg",
+    "temi": [
+      "brunello cucinelli",
+      "lusso",
+      "moda",
+      "piazza affari",
+      "ftse mib"
+    ]
+  },
+  "stellantis-auburn-hills-sede": {
+    "file": "stellantis-auburn-hills-sede.jpg",
+    "soggetto": "La sede nordamericana di Stellantis ad Auburn Hills, nel Michigan (già sede mondiale di Chrysler)",
+    "autore": "Ajay Suresh",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chrysler_World_Headquarters_and_Technology_Center_(51378087937).jpg",
+    "temi": [
+      "stellantis",
+      "chrysler",
+      "jeep",
+      "stati uniti",
+      "automotive",
+      "auburn hills"
+    ]
   }
 }
