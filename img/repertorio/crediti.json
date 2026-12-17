@@ -2262,5 +2262,19 @@
       "politica monetaria",
       "banca centrale europea"
     ]
+  },
+  "technoprobe-chip-premio-inventore": {
+    "file": "technoprobe-chip-premio-inventore.jpg",
+    "soggetto": "Una scheda di Technoprobe per il collaudo dei chip",
+    "autore": "Unione europea (Ivory Production)",
+    "licenza": "CC BY 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:European_Inventor_Award_2026_-_Technoprobe,_Italy_(04).jpg",
+    "temi": [
+      "technoprobe",
+      "chip",
+      "semiconduttori",
+      "piazza affari",
+      "tech"
+    ]
   }
 }
