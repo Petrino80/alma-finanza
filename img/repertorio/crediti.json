@@ -2219,5 +2219,48 @@
       "automotive",
       "auburn hills"
     ]
+  },
+  "nvidia-blackwell-b200-scheda": {
+    "file": "nvidia-blackwell-b200-scheda.jpg",
+    "soggetto": "Un sistema Nvidia con otto processori grafici Blackwell in un centro dati",
+    "autore": "Javils00",
+    "licenza": "CC0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Grafica_Nvidia_B200.jpg",
+    "temi": [
+      "nvidia",
+      "chip",
+      "semiconduttori",
+      "intelligenza artificiale",
+      "data center",
+      "wall street"
+    ]
+  },
+  "stmicroelectronics-sede-edificio": {
+    "file": "stmicroelectronics-sede-edificio.jpg",
+    "soggetto": "Un edificio di STMicroelectronics visto dall'alto",
+    "autore": "Alexey M.",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:STMicroelectronics-building.JPG",
+    "temi": [
+      "stmicroelectronics",
+      "chip",
+      "semiconduttori",
+      "piazza affari",
+      "ftse mib"
+    ]
+  },
+  "christine-lagarde-parlamento-europeo": {
+    "file": "christine-lagarde-parlamento-europeo.jpg",
+    "soggetto": "Christine Lagarde, presidente della BCE, al Parlamento europeo",
+    "autore": "Philippe Buissin / Unione europea (Parlamento europeo)",
+    "licenza": "© Unione europea, riutilizzo consentito con attribuzione",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Christine_Lagarde_-_20250320_EP-182300A_PB9_134.jpg",
+    "temi": [
+      "bce",
+      "lagarde",
+      "tassi",
+      "politica monetaria",
+      "banca centrale europea"
+    ]
   }
 }
