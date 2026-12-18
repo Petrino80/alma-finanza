@@ -2291,5 +2291,48 @@
       "intelligenza artificiale",
       "stablecoin"
     ]
+  },
+  "micron-modulo-memoria-ddr": {
+    "file": "micron-modulo-memoria-ddr.jpg",
+    "soggetto": "Un modulo di memoria DDR prodotto da Micron",
+    "autore": "Mixabest",
+    "licenza": "Pubblico dominio",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Micron_PC2700_DDR_ECC_REG.JPG",
+    "temi": [
+      "micron",
+      "memoria",
+      "dram",
+      "semiconduttori",
+      "wall street"
+    ]
+  },
+  "fincantieri-monfalcone-nave-costruzione": {
+    "file": "fincantieri-monfalcone-nave-costruzione.jpg",
+    "soggetto": "Una nave da crociera in costruzione nel cantiere Fincantieri di Monfalcone",
+    "autore": "lappino",
+    "licenza": "CC BY 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Mein_Schiff_Relax_Construction.jpg",
+    "temi": [
+      "fincantieri",
+      "cantieri navali",
+      "navi da crociera",
+      "monfalcone",
+      "piazza affari"
+    ]
+  },
+  "centrale-idroelettrica-grosio": {
+    "file": "centrale-idroelettrica-grosio.jpg",
+    "soggetto": "La centrale idroelettrica di Grosio, in Valtellina",
+    "autore": "Sjaak Kempe",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Centrale_idroelettrica_di_Grosio,_Italy.jpg",
+    "temi": [
+      "a2a",
+      "idroelettrico",
+      "energia",
+      "utility",
+      "concessioni",
+      "valtellina"
+    ]
   }
 }

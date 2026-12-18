@@ -15,6 +15,41 @@
       <priority>0.3</priority>
   </url>
 
+  <!-- Articoli 18 dicembre 2026 -->
+  <url>
+      <loc>https://www.almafinanza.com/articolo-corporate-18dic-a2a-idroelettrico-legge-bilancio-utility.html</loc>
+      <lastmod>2026-12-18</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-18</news:publication_date>
+          <news:title>A2A al minimo dell&#x27;anno (−4,71%): che cosa prevede la norma della manovra sulle centrali idroelettriche e quanto pesa sui conti</news:title>
+      </news:news>
+  </url>
+  <url>
+      <loc>https://www.almafinanza.com/articolo-wall-street-18dic-sp500-terza-seduta-rialzo-micron-nike-scadenze.html</loc>
+      <lastmod>2026-12-18</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-18</news:publication_date>
+          <news:title>Wall Street sale per la terza seduta: S&amp;P 500 +1,46%, Nasdaq +1,92%. Micron −6,22% nonostante i conti record, Nike −6,65%</news:title>
+      </news:news>
+  </url>
+  <url>
+      <loc>https://www.almafinanza.com/articolo-piazza-affari-18dic-ftse-mib-fincantieri-tenaris-a2a-enel.html</loc>
+      <lastmod>2026-12-18</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-18</news:publication_date>
+          <news:title>Piazza Affari sale con l&#x27;Europa, FTSE MIB +1,08%: corrono Fincantieri +4,16% e Tenaris +3,21%. A2A −4,71% ed Enel −1,48% sulla norma per l&#x27;idroelettrico</news:title>
+      </news:news>
+  </url>
+
   <!-- Articoli 17 dicembre 2026 -->
   <url>
       <loc>https://www.almafinanza.com/articolo-tech-17dic-ai-conto-corrente-stablecoin-banche-fed.html</loc>
@@ -5709,67 +5744,73 @@
 
   <url>
       <loc>https://www.almafinanza.com/archivio.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-10.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-09.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-08.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-07.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-06.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-05.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-04.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-03.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-02.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-11.html</loc>
-      <lastmod>2026-12-17</lastmod>
+      <lastmod>2026-12-19</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.5</priority>
+  </url>
+  <url>
+      <loc>https://www.almafinanza.com/archivio-2026-12.html</loc>
+      <lastmod>2026-12-19</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
