@@ -24,6 +24,7 @@ BLOCCHI DA METTERE NEL TESTO DELL'ARTICOLO, DOPO il paragrafo <p class="lead"> (
   a 50 e 200 sedute degli ultimi 12 mesi fino alla seduta indicata, dati Yahoo, disegnato da impagina-tecnica.py
       <!-- GRAFICO | FTSEMIB.MI | 2026-12-04 -->
       simbolo: uno dei mercati o dei titoli di impagina-tecnica.py; i numeri del testo da: python3 impagina-tecnica.py --grafico SIMBOLO --al DATA
+  Firma (facoltativo, articoli d'autore): <!-- AUTORE | Nome Cognome | https://profilo --> dopo il lead (link facoltativo); senza, la firma è «Redazione Alma Finanza».
   Sintesi (facoltativo): <!-- SINTESI --><ul><li>...</li></ul><!-- /SINTESI -->
       Se manca, l'"In sintesi" si ricava dal riquadro finale "Da ricordare" (voci separate da " · ").
       Se mancano entrambi lo script si ferma: non inventa nulla.
@@ -132,6 +133,9 @@ def leggi(path):
     fg = re.search(r'<figure.*?<img src="([^"]+)"[^>]*alt="([^"]*)".*?<figcaption[^>]*>(.*?)</figcaption>', art, re.S)
     d['img'], d['alt'], d['cap'] = (fg.group(1), fg.group(2), testo(fg.group(3))) if fg else (None, '', '')
     d['body'] = art[art.index('<p class="lead">'):]
+    au = re.search(r'<!--\s*AUTORE\s*\|\s*([^|>]+?)\s*(?:\|\s*(\S+?)\s*)?-->', art)
+    d['autore'] = au.group(1).strip() if au else None
+    d['autore_url'] = au.group(2) if au and au.group(2) else None
     d['canon'] = re.search(r'<link rel="canonical" href="([^"]+)"', s).group(1)
     ft = re.search(r'<footer.*?<p[^>]*>(.*?)</p>', s, re.S)
     d['disclaimer'] = ft.group(1).strip() if ft else ''
@@ -263,18 +267,26 @@ def trasforma(d, correlati):
     if correlati:
         corr = '<section class="more"><h3>Dalla stessa giornata</h3><div class="corr">%s</div></section>' % ''.join(
             '<a href="%s"><img src="%s" alt="" loading="lazy"><div class="c"><small>%s</small><h4>%s</h4></div></a>' % (f, im, c, t_) for f, c, t_, im in correlati)
+    if d.get('autore'):   # articolo firmato: iniziali al posto della A e nome dell'autore
+        ini = ''.join(w[0] for w in d['autore'].split()[:2]).upper()
+        nome = html.escape(d['autore'])
+        if d.get('autore_url'):
+            nome = '<a href="%s" rel="author noopener" target="_blank" style="color:inherit">%s</a>' % (html.escape(d['autore_url']), nome)
+        firma = '<span class="av" style="font-family:Manrope,Inter,sans-serif;font-size:.78rem;font-weight:700">%s</span><b>%s</b>' % (html.escape(ini), nome)
+    else:
+        firma = '<span class="av">A</span><b>Redazione Alma Finanza</b>'
     pagina = (
         MARK + '\n<div class="bar"></div>\n'
         '<header class="top"><div class="top-in"><a class="logo" href="index.html"><span class="a">A</span><span class="t">LMA FINANZA</span></a>'
         '<nav class="nv">%s</nav><div class="tools"><button class="tgl" onclick="toggleTheme()" title="Cambia tema" aria-label="Cambia tema">☀️</button></div></div></header>\n%s\n'
         '<div class="wrap"><div class="crumb">%s</div><div class="grid"><main>\n'
         '<div class="cat">%s%s</div><h1>%s</h1><p class="deck">%s</p>\n'
-        '<div class="by"><span class="av">A</span><b>Redazione Alma Finanza</b><span>·</span><time datetime="%s">%s, %s</time><span>·</span><span>Lettura %s min</span><span class="sp"></span>%s</div>\n'
+        '<div class="by">%s<span>·</span><time datetime="%s">%s, %s</time><span>·</span><span>Lettura %s min</span><span class="sp"></span>%s</div>\n'
         '%s\n%s\n%s\n<div class="sint-m">%s</div>\n<div class="prose">\n%s\n</div>%s</main>\n'
         '<aside class="rail">%s%s%s</aside></div>\n%s</div>\n'
         '<footer><a class="logo" href="index.html"><span class="a">A</span><span class="t">LMA FINANZA</span></a><p>%s</p></footer>\n'
         '<script src="articolo-d.js?v=%s"></script>\n') % (
-        nav, tick, crumb, catl, sotto, d['h1'], d['deck'], d['dt'], data_lunga, dt.strftime('%H:%M'), d['min'], share,
+        nav, tick, crumb, catl, sotto, d['h1'], d['deck'], firma, d['dt'], data_lunga, dt.strftime('%H:%M'), d['min'], share,
         figura, kp, marker, sint_card, b, CTA, sint_card, toc, imp_card, corr, d['disclaimer'], CSS_V)
     # head: via Tailwind e stile inline, dentro il foglio condiviso e i font nuovi
     s = d['src']

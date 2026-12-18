@@ -2276,5 +2276,20 @@
       "piazza affari",
       "tech"
     ]
+  },
+  "chase-filiale-miami": {
+    "file": "chase-filiale-miami.jpg",
+    "soggetto": "Una filiale di Chase, la banca al dettaglio di JPMorgan, a Miami",
+    "autore": "Phillip Pessar",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Chase_Bank_Branch_Miami_(50637135308).jpg",
+    "temi": [
+      "jpmorgan",
+      "chase",
+      "banche",
+      "conto corrente",
+      "intelligenza artificiale",
+      "stablecoin"
+    ]
   }
 }
