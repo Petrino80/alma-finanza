@@ -397,11 +397,20 @@ def mercati():
                 c = [x.strip() for x in riga.split("|")]
                 if len(c) == 4 and (c[0] not in ultimo or m.group(1) >= ultimo[c[0]][0]):
                     ultimo[c[0]] = (m.group(1), c[1], float(c[2]), float(c[3]), pathlib.Path(f).name)
-    for sim in ORDINE_INDICI:            # se manca l'articolo di chiusura della seduta più recente, il dato ufficiale da Yahoo Finance
-        y = chiusura_yahoo(sim)
-        if y and (sim not in ultimo or y[0] > ultimo[sim][0]):
+    # Se manca l'articolo di chiusura della seduta più recente, il dato ufficiale da Yahoo Finance. Gli indici dello stesso mercato
+    # si aggiornano solo tutti insieme: Yahoo a volte ha la chiusura nuova di uno solo, e sotto un'unica data finirebbero sedute diverse.
+    for mercato in dict.fromkeys(MERCATO[s] for s in ORDINE_INDICI):
+        sims = [s for s in ORDINE_INDICI if MERCATO[s] == mercato]
+        nuovi = {s: chiusura_yahoo(s) for s in sims}
+        giorni = {y[0] if y else None for y in nuovi.values()}
+        if not any(y and (s not in ultimo or y[0] > ultimo[s][0]) for s, y in nuovi.items()):
+            continue
+        if len(giorni) > 1:
+            print('   striscia Mercati: %s resta alla chiusura dell\'articolo, Yahoo non ha ancora la stessa seduta per tutti gli indici' % mercato)
+            continue
+        for sim, y in nuovi.items():
             print('   striscia Mercati: %s alla chiusura del %s da Yahoo Finance (nessun articolo di chiusura)' % (sim, y[0]))
-            ultimo[sim] = (y[0], NOME_INDICE[sim], y[1], y[2], PAGINA_MERCATO[MERCATO[sim]])
+            ultimo[sim] = (y[0], NOME_INDICE[sim], y[1], y[2], PAGINA_MERCATO[mercato])
     if not ultimo:
         return ""
     lib = _lib_articolo()

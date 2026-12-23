@@ -2334,5 +2334,87 @@
       "concessioni",
       "valtellina"
     ]
+  },
+  "google-sede-mountain-view-insegna": {
+    "file": "google-sede-mountain-view-insegna.jpg",
+    "soggetto": "L'insegna di Google nella sede di Mountain View, in California",
+    "autore": "Anthony Quintano",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_Google_Logo_(52640780843).jpg",
+    "temi": [
+      "google",
+      "alphabet",
+      "wall street",
+      "tech",
+      "intelligenza artificiale"
+    ]
+  },
+  "leonardo-t346-aereo-addestratore": {
+    "file": "leonardo-t346-aereo-addestratore.jpg",
+    "soggetto": "Un T-346A, l'aereo da addestramento prodotto da Leonardo",
+    "autore": "Ronnie Macdonald",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Leonardo_T346A_Master_5D4_0799_(53075093447).jpg",
+    "temi": [
+      "leonardo",
+      "difesa",
+      "aerospazio",
+      "piazza affari"
+    ]
+  },
+  "ospedale-niguarda-ingresso": {
+    "file": "ospedale-niguarda-ingresso.jpg",
+    "soggetto": "L'ingresso dell'ospedale Niguarda di Milano: BFF Bank compra i crediti delle imprese verso ospedali ed enti pubblici",
+    "autore": "Angels1964",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Milano_-_Ospedale_Maggiore_Ca'_Granda_Niguarda_-_Blocco_centrale_e_ingresso.jpg",
+    "temi": [
+      "ospedale",
+      "sanità",
+      "bff bank",
+      "factoring",
+      "pubblica amministrazione"
+    ]
+  },
+  "wafer-semiconduttori-camera-pulita": {
+    "file": "wafer-semiconduttori-camera-pulita.jpg",
+    "soggetto": "Un wafer di silicio estratto da un macchinario per la produzione di chip",
+    "autore": "Purdue Engineering",
+    "licenza": "CC BY 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+    "temi": [
+      "chip",
+      "semiconduttori",
+      "wafer",
+      "applied materials",
+      "tech"
+    ]
+  },
+  "banco-bpm-piazza-meda-milano": {
+    "file": "banco-bpm-piazza-meda-milano.jpg",
+    "soggetto": "La sede storica della Banca Popolare di Milano, oggi Banco BPM, in piazza Meda",
+    "autore": "Paolobon140",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Veduta_di_tre_quarti_del_Palazzo_della_Banca_Popolare_di_Milano.jpg",
+    "temi": [
+      "banco bpm",
+      "banche",
+      "milano",
+      "piazza affari"
+    ]
+  },
+  "campidoglio-notte-cupola": {
+    "file": "campidoglio-notte-cupola.jpg",
+    "soggetto": "La cupola del Campidoglio a Washington, sede del Congresso degli Stati Uniti",
+    "autore": "John Brighenti",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_at_night_(53385131597).jpg",
+    "temi": [
+      "congresso",
+      "campidoglio",
+      "usa",
+      "legge",
+      "export"
+    ]
   }
 }
