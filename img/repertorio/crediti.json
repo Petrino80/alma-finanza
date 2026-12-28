@@ -2416,5 +2416,33 @@
       "legge",
       "export"
     ]
+  },
+  "porto-los-angeles-portacontainer": {
+    "file": "porto-los-angeles-portacontainer.jpg",
+    "soggetto": "Una nave portacontainer al porto di Los Angeles, uno dei principali punti di arrivo delle merci cinesi negli Stati Uniti",
+    "autore": "Downtowngal",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Container_ship_NYK_Themis_at_the_Port_of_Los_Angeles.jpg",
+    "temi": [
+      "cina",
+      "commercio",
+      "dazi",
+      "tregua",
+      "porto"
+    ]
+  },
+  "tubi-perforazione-petrolio-north-dakota": {
+    "file": "tubi-perforazione-petrolio-north-dakota.jpg",
+    "soggetto": "Tubi d'acciaio per la perforazione dei pozzi di petrolio in North Dakota, negli Stati Uniti (foto d'archivio)",
+    "autore": "Joshua Doubek",
+    "licenza": "CC BY-SA 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:ND_Bakken_Drill_Pipe.JPG",
+    "temi": [
+      "tubi",
+      "petrolio",
+      "tenaris",
+      "perforazione",
+      "energia"
+    ]
   }
 }
