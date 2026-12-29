@@ -2444,5 +2444,44 @@
       "perforazione",
       "energia"
     ]
+  },
+  "mountain-pass-miniera-terre-rare": {
+    "file": "mountain-pass-miniera-terre-rare.jpg",
+    "soggetto": "La miniera di terre rare di Mountain Pass, in California, di proprietà di MP Materials (foto d'archivio)",
+    "autore": "Tmy350",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg",
+    "temi": [
+      "terre-rare",
+      "miniera",
+      "cina",
+      "export",
+      "mp-materials"
+    ]
+  },
+  "leonardo-aw249-elicottero": {
+    "file": "leonardo-aw249-elicottero.jpg",
+    "soggetto": "L'elicottero da combattimento AW249 di Leonardo in volo (foto d'archivio)",
+    "autore": "Yakitaki26",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Aw249.jpg",
+    "temi": [
+      "leonardo",
+      "difesa",
+      "elicottero"
+    ]
+  },
+  "avana-porto-alba": {
+    "file": "avana-porto-alba.jpg",
+    "soggetto": "Il porto dell'Avana, a Cuba, all'alba (foto d'archivio del 2018)",
+    "autore": "kuhnmi",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Havana_Port_(40389777970).jpg",
+    "temi": [
+      "cuba",
+      "avana",
+      "porto",
+      "geopolitica"
+    ]
   }
 }
