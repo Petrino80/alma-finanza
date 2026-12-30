@@ -15,6 +15,41 @@
       <priority>0.3</priority>
   </url>
 
+  <!-- Articoli 29 dicembre 2026 -->
+  <url>
+      <loc>https://www.almafinanza.com/articolo-wall-street-29dic-sp500-nasdaq-micron-treasury-5-per-cento-media-200-sedute.html</loc>
+      <lastmod>2026-12-29</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-29</news:publication_date>
+          <news:title>Wall Street, seconda seduta in calo: S&amp;P 500 −0,34%, Nasdaq −0,61%. Micron −4,54%, il Treasury a 10 anni al 5,06%, Moderna +6,89%</news:title>
+      </news:news>
+  </url>
+  <url>
+      <loc>https://www.almafinanza.com/articolo-corporate-29dic-moderna-corte-appello-brevetti-arbutus-1-3-miliardi.html</loc>
+      <lastmod>2026-12-29</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-29</news:publication_date>
+          <news:title>Moderna +6,89% dopo la sentenza sul brevetto: la Corte d&#x27;appello la protegge da un conto fino a 1,3 miliardi. Arbutus −18,18%</news:title>
+      </news:news>
+  </url>
+  <url>
+      <loc>https://www.almafinanza.com/articolo-piazza-affari-29dic-ftse-mib-settimo-rialzo-saipem-eni-unicredit.html</loc>
+      <lastmod>2026-12-29</lastmod>
+      <changefreq>never</changefreq>
+      <priority>0.9</priority>
+      <news:news>
+          <news:publication><news:name>Alma Finanza</news:name><news:language>it</news:language></news:publication>
+          <news:publication_date>2026-12-29</news:publication_date>
+          <news:title>Piazza Affari, settimo rialzo di fila: FTSE MIB +0,36% con Saipem +2,07% ed Eni +1,89%. Cucinelli in coda, BFF Bank −4,17%</news:title>
+      </news:news>
+  </url>
+
   <!-- Articoli 28 dicembre 2026 -->
   <url>
       <loc>https://www.almafinanza.com/articolo-wall-street-28dic-sp500-terre-rare-chip-moderna-crociere.html</loc>
@@ -5862,73 +5897,73 @@
 
   <url>
       <loc>https://www.almafinanza.com/archivio.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-10.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-09.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-08.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-07.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-06.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-05.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-04.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-03.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-02.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-11.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>
   <url>
       <loc>https://www.almafinanza.com/archivio-2026-12.html</loc>
-      <lastmod>2026-12-29</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
   </url>

@@ -2483,5 +2483,35 @@
       "porto",
       "geopolitica"
     ]
+  },
+  "corte-appello-federal-circuit-washington": {
+    "file": "corte-appello-federal-circuit-washington.jpg",
+    "soggetto": "La sede della Corte d'appello federale per il Federal Circuit, a Washington",
+    "autore": "Tony Webster from Portland, Oregon, United States",
+    "licenza": "CC BY 2.0",
+    "fonte": "https://commons.wikimedia.org/wiki/United_States_Court_of_Appeals_for_the_Federal_Circuit_(14323809751).jpg",
+    "temi": [
+      "moderna",
+      "brevetti",
+      "corte",
+      "tribunale",
+      "arbutus",
+      "sanità"
+    ]
+  },
+  "saipem-7000-nave-gru": {
+    "file": "saipem-7000-nave-gru.jpg",
+    "soggetto": "La nave per grandi lavori in mare Saipem 7000",
+    "autore": "Jan Winkler",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/Saipem_7000_(2025).jpg",
+    "temi": [
+      "saipem",
+      "eni",
+      "petrolio",
+      "offshore",
+      "energia",
+      "piazza affari"
+    ]
   }
 }
