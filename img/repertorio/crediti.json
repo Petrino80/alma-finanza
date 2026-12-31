@@ -2513,5 +2513,34 @@
       "energia",
       "piazza affari"
     ]
+  },
+  "saipem-palazzo-uffici": {
+    "file": "saipem-palazzo-uffici.jpg",
+    "soggetto": "Il terzo palazzo uffici Saipem (foto del gennaio 2020)",
+    "autore": "Marcuscalabresus",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Terzo_palazzo_Uffici_-_Saipem_(Gennaio_2020).jpg",
+    "temi": [
+      "saipem",
+      "energia",
+      "piazza affari",
+      "ftse mib",
+      "uffici"
+    ]
+  },
+  "wall-street-strada-manhattan": {
+    "file": "wall-street-strada-manhattan.jpg",
+    "soggetto": "Wall Street, la strada della finanza a Lower Manhattan",
+    "autore": "Jakub Hałun",
+    "licenza": "CC BY 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Wall_Street,_Manhattan,_New_York_City,_20231002_172333.jpg",
+    "temi": [
+      "wall street",
+      "new york",
+      "borsa usa",
+      "verbali fed",
+      "fine anno",
+      "dow jones"
+    ]
   }
 }
